@@ -1,4 +1,4 @@
-# Drip Store (Digital Store)
+# IEL FULLSTACK - DRIP STORE - Front-end
 
 Loja virtual em React + Vite seguindo o README e o layout do Figma do projeto.
 
