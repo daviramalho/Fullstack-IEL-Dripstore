@@ -1,0 +1,8 @@
+.section { margin-top: 56px; }
+.section__head { display: flex; align-items: center; margin-bottom: 24px; }
+.section__head h2 { font-size: 24px; font-weight: 700; color: var(--dark-gray-2); }
+.section__head--left { justify-content: space-between; }
+.section__head--center { justify-content: center; position: relative; }
+.section__head--center a { position: absolute; right: 0; }
+.section__head a { font-size: 18px; color: var(--primary); text-decoration: none; }
+.section__head a:hover { text-decoration: underline; }
